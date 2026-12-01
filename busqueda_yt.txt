@@ -1,11 +1,17 @@
-google bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"bozztv.com.","type":1}],"Authority":[{"name":"com.","type":6,"TTL":900,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794201186 1800 900 604800 900"}],"Comment":"Response from 2001:502:7094::30."}
-cloudflare bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"bozztv.com","type":1}],"Authority":[{"name":"com","type":6,"TTL":900,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794201186 1800 900 604800 900"}]}
-google lbgo.bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"lbgo.bozztv.com.","type":1}],"Authority":[{"name":"com.","type":6,"TTL":900,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794201186 1800 900 604800 900"}],"Comment":"Response from 2001:503:d414::30."}
-cloudflare lbgo.bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"lbgo.bozztv.com","type":1}],"Authority":[{"name":"com","type":6,"TTL":618,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794200901 1800 900 604800 900"}]}
-google live20.bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"live20.bozztv.com.","type":1}],"Authority":[{"name":"com.","type":6,"TTL":900,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794201186 1800 900 604800 900"}],"Comment":"Response from 192.55.83.30."}
-cloudflare live20.bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"live20.bozztv.com","type":1}],"Authority":[{"name":"com","type":6,"TTL":882,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794201171 1800 900 604800 900"}]}
-google web13.bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"web13.bozztv.com.","type":1}],"Authority":[{"name":"com.","type":6,"TTL":900,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794201186 1800 900 604800 900"}],"Comment":"Response from 192.42.93.30."}
-cloudflare web13.bozztv.com: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"web13.bozztv.com","type":1}],"Authority":[{"name":"com","type":6,"TTL":900,"data":"a.gtld-servers.net. nstld.verisign-grs.com. 1794201186 1800 900 604800 900"}]}
-RDAP status: ['client delete prohibited', 'client hold', 'client renew prohibited', 'client transfer prohibited', 'client update prohibited']
-RDAP events: [('registration', '2017-11-22T19:00:14Z'), ('expiration', '2026-11-22T19:00:14Z'), ('last changed', '2026-11-08T21:13:11Z'), ('last update of RDAP database', '2026-11-09T05:13:15Z')]
-RDAP ns: ['NS-1209.AWSDNS-23.ORG', 'NS-1841.AWSDNS-38.CO.UK', 'NS-351.AWSDNS-43.COM', 'NS-834.AWSDNS-40.NET']
+RDAP status: ['client delete prohibited', 'client renew prohibited', 'client transfer prohibited', 'client update prohibited']
+RDAP events: [('registration', '2017-11-22T19:00:14Z'), ('expiration', '2028-11-22T19:00:14Z'), ('last changed', '2026-11-09T20:39:42Z'), ('last update of RDAP database', '2026-12-01T01:46:28Z')]
+google bozztv: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"lbgo.bozztv.com.","type":1}],"Authority":[{"name":"bozztv.com.","type":6,"TTL":297,"data":"ns-351.awsdns-43.com. a
+== https://ssh101.com/live/myevent2025 len=10087
+  m3u8: https://183.giatvcdn.com/ssh101/ssh101/myevent2025/playlist.m3u8
+  dominios: ssh101.com(6), www.ssh101.com(4), amzn.to(1), 183.giatvcdn.com(1), connect.facebook.net(1), twitter.com(1), platform.twitter.com(1), www.livestreamingcdn.com(1), www.statcounter.com(1), statcounter.com(1), c.statcounter.com(1)
+== https://ssh101.com/live/magicplus len=10080
+  m3u8: https://183.giatvcdn.com/ssh101/ssh101/magicplus/playlist.m3u8
+  dominios: ssh101.com(6), www.ssh101.com(4), stream4us.com(1), 183.giatvcdn.com(1), connect.facebook.net(1), twitter.com(1), platform.twitter.com(1), www.livestreamingcdn.com(1), www.statcounter.com(1), statcounter.com(1), c.statcounter.com(1)
+== https://ssh101.com/ len=2040074
+  m3u8: https://p2p.giatvcdn.com/?src=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2F1273xonas%2Fplaylist.m3u8
+  m3u8: https://p2p.giatvcdn.com/?src=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2F17canalsuper%2Fplaylist.m3u8
+  m3u8: https://p2p.giatvcdn.com/?src=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2F1seligtv26%2Fplaylist.m3u8
+  m3u8: https://p2p.giatvcdn.com/?src=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2F2024suyaitv%2Fplaylist.m3u8
+  m3u8: https://p2p.giatvcdn.com/?src=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2F28061968%2Fplaylist.m3u8
+  m3u8: https://p2p.giatvcdn.com/?src=https%3A%2F%2F183.giatvcdn.com%2Fssh101%2Fssh101%2F414267%2Fplaylist.m3u8
+  dominios: 183.giatvcdn.com(689), p2p.giatvcdn.com(688), gia.tv(5), ssh101.com(3), p2p.gia.tv(2), v2.ssh101.com(2), cdn.tailwindcss.com(1), cdnjs.cloudflare.com(1), www.google.com(1), usb.bozztv.com(1)
