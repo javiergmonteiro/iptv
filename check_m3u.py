@@ -17,6 +17,10 @@ directo (watch?v=...). En cada revision se busca el directo que esta al
 aire y en lista.m3u se escribe el link del addon de YouTube de Kodi con
 el ID actual, asi sigue andando aunque el canal reinicie la transmision.
 
+Canales de SSH101: si el link tiene la ruta /ssh101/ssh101/<canal>/, se lee
+el link vigente de https://ssh101.com/live/<canal> y ese es el que va a
+lista.m3u, asi una mudanza de servidor no tira los canales.
+
 Uso:  python check_m3u.py [maestra] [salida]
 Solo usa la libreria estandar de Python.
 """
@@ -167,6 +171,34 @@ def leer_pagina(html):
     return vid, titulo, en_vivo
 
 
+SSH101_ID = re.compile(r"/(?:akamai)?ssh101/ssh101/([^/?#]+)/")
+# url de la maestra -> link vigente segun la pagina de SSH101 (lo guarda main)
+LINKS_SSH101 = {}
+
+
+def link_ssh101(url, estado):
+    """SSH101 muda sus servidores cada tanto (bozztv.com -> giatvcdn.com).
+    La pagina publica de cada canal siempre muestra el link vigente, asi
+    que lo leemos de ahi. Si la pagina no responde, usamos el ultimo
+    conocido; si nunca lo supimos, el de la maestra."""
+    m = SSH101_ID.search(url)
+    if not m:
+        return url, ""
+    anterior = estado.get(url, {}).get("link_actual", url)
+    try:
+        req = urllib.request.Request(f"https://ssh101.com/live/{m.group(1)}",
+                                     headers={"User-Agent": YT_UA})
+        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+            html = r.read(500_000).decode("utf-8", "ignore")
+    except Exception:
+        return anterior, ""
+    v = re.search(r'src:\s*"(https://[^"]+\.m3u8)"', html)
+    if not v:
+        return anterior, ""
+    nuevo = v.group(1)
+    return nuevo, (", link actualizado" if nuevo != anterior else "")
+
+
 def revisar(canal, estado):
     """Devuelve (ok, detalle, url_para_kodi, video_id)."""
     extinf, url = canal
@@ -175,8 +207,11 @@ def revisar(canal, estado):
         return ok, detalle, (YT_PLUGIN + vid) if vid else url, vid
     if url.startswith("plugin://"):
         return None, "link de addon de Kodi, no se puede revisar", url, None
-    ok, detalle = probar(url)
-    return ok, detalle, url, None
+    vigente, aviso = link_ssh101(url, estado)
+    if vigente != url:
+        LINKS_SSH101[url] = vigente
+    ok, detalle = probar(vigente)
+    return ok, detalle + aviso, vigente, None
 
 
 def main():
@@ -204,6 +239,8 @@ def main():
             nuevo_estado[url]["video_id"] = vid
         elif url in estado and "video_id" in estado[url]:
             nuevo_estado[url]["video_id"] = estado[url]["video_id"]
+        if url in LINKS_SSH101:
+            nuevo_estado[url]["link_actual"] = LINKS_SSH101[url]
         if fallos >= FALLOS_PARA_OCULTAR or (not ok and url_kodi == url and es_youtube(extinf)):
             ocultos.append(f"  [X] {n}  ({detalle}, {fallos} fallos seguidos)")
         else:
