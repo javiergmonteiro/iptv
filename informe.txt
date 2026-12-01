@@ -1,9 +1,16 @@
-Revision 2026-12-01 01:46 UTC: 2 en la lista, 2 ocultos, 4 total
+Revision 2026-12-01 01:47 UTC: 18 en la lista, 0 ocultos, 18 total
 
-Directos de YouTube:
-  [YT] Lofi Girl  (christmas lofi radio 🎄 cozy ambience to relax to [4t4AQ15yj1M])
-  [YT] Al Jazeera English  (🔴 Al Jazeera English | Live [gCNeDWCI0vo])
-
-Ocultos (caidos):
-  [X] Yu-Gi-Oh! Duel Monsters  (no esta transmitiendo en vivo, 1 fallos seguidos)
-  [X] Yu-Gi-Oh! GX  (no esta transmitiendo en vivo, 1 fallos seguidos)
+Fallaron esta vez (siguen en la lista):
+  [?] Retro Toons ##0  (HTTP 502, fallo 1/2)
+  [?] Retro Toons ##1  (HTTP 404, fallo 1/2)
+  [?] Canal Retrox TV ##0  (HTTP 404, fallo 1/2)
+  [?] Locomotion ##0  (HTTP 404, fallo 1/2)
+  [?] Simpsons TV ##0  (HTTP 404, fallo 1/2)
+  [?] Mix Bolivia TV ##0  (HTTP 404, fallo 1/2)
+  [?] Magic Kids ##0  (HTTP 404, fallo 1/2)
+  [?] TaltalTV Clasico ##0  (TimeoutError, fallo 1/2)
+  [?] Cartoon Network Clasico LAT ##0  (HTTP 502, fallo 1/2)
+  [?] Cartoon Network Clasico LAT ##1  (HTTP 404, fallo 1/2)
+  [?] Canal Retrox TV ##1  (HTTP 404, fallo 1/2)
+  [?] Canal Dragon Ball ##1  (HTTP 404, fallo 1/2)
+  [?] Magic Kids ##1  (HTTP 404, fallo 1/2)

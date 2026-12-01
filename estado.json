@@ -1,20 +1,74 @@
 {
- "https://www.youtube.com/live/434nAi7ibV4": {
+ "https://183.giatvcdn.com/akamaissh101/ssh101/retrotoons/chunks.m3u8": {
   "fallos": 1,
-  "ultimo": "no esta transmitiendo en vivo"
+  "ultimo": "HTTP 502"
  },
- "https://www.youtube.com/live/zpfvKzuCB-k": {
+ "https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8": {
   "fallos": 1,
-  "ultimo": "no esta transmitiendo en vivo"
+  "ultimo": "HTTP 404"
  },
- "https://www.youtube.com/@LofiGirl": {
-  "fallos": 0,
-  "ultimo": "christmas lofi radio 🎄 cozy ambience to relax to [4t4AQ15yj1M]",
-  "video_id": "4t4AQ15yj1M"
+ "https://183.giatvcdn.com/ssh101/ssh101/retyroxtv/chunks.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  },
- "https://www.youtube.com/@aljazeeraenglish": {
+ "https://183.giatvcdn.com/ssh101/ssh101/myevent2025/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
+ },
+ "https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8": {
   "fallos": 0,
-  "ultimo": "🔴 Al Jazeera English | Live [gCNeDWCI0vo]",
-  "video_id": "gCNeDWCI0vo"
+  "ultimo": "HTTP 200"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/simplat/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/mixboliviatvhd/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
+ },
+ "https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
+ },
+ "https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
+ },
+ "https://183.giatvcdn.com/giatvplayout7/giatv-210394/tracks-v1a1/mono.ts.m3u8": {
+  "fallos": 1,
+  "ultimo": "TimeoutError"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
+ },
+ "https://183.giatvcdn.com/akamaissh101/ssh101/cartoonclasico/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 502"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/cartoonclasico/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/retyroxtv/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/dball/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
+ },
+ "https://183.giatvcdn.com/ssh101/ssh101/magicplus/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  }
 }

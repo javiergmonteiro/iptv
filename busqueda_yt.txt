@@ -1,10 +1,10 @@
 RDAP status: ['client delete prohibited', 'client renew prohibited', 'client transfer prohibited', 'client update prohibited']
-RDAP events: [('registration', '2017-11-22T19:00:14Z'), ('expiration', '2028-11-22T19:00:14Z'), ('last changed', '2026-11-09T20:39:42Z'), ('last update of RDAP database', '2026-12-01T01:46:28Z')]
-google bozztv: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"lbgo.bozztv.com.","type":1}],"Authority":[{"name":"bozztv.com.","type":6,"TTL":297,"data":"ns-351.awsdns-43.com. a
-== https://ssh101.com/live/myevent2025 len=10087
+RDAP events: [('registration', '2017-11-22T19:00:14Z'), ('expiration', '2028-11-22T19:00:14Z'), ('last changed', '2026-11-09T20:39:42Z'), ('last update of RDAP database', '2026-12-01T01:47:43Z')]
+google bozztv: {"Status":3,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"lbgo.bozztv.com.","type":1}],"Authority":[{"name":"bozztv.com.","type":6,"TTL":27,"data":"ns-351.awsdns-43.com. aw
+== https://ssh101.com/live/myevent2025 len=10112
   m3u8: https://183.giatvcdn.com/ssh101/ssh101/myevent2025/playlist.m3u8
-  dominios: ssh101.com(6), www.ssh101.com(4), amzn.to(1), 183.giatvcdn.com(1), connect.facebook.net(1), twitter.com(1), platform.twitter.com(1), www.livestreamingcdn.com(1), www.statcounter.com(1), statcounter.com(1), c.statcounter.com(1)
-== https://ssh101.com/live/magicplus len=10080
+  dominios: ssh101.com(6), www.ssh101.com(4), stream4us.com(1), 183.giatvcdn.com(1), connect.facebook.net(1), twitter.com(1), platform.twitter.com(1), www.livestreamingcdn.com(1), www.statcounter.com(1), statcounter.com(1), c.statcounter.com(1)
+== https://ssh101.com/live/magicplus len=10074
   m3u8: https://183.giatvcdn.com/ssh101/ssh101/magicplus/playlist.m3u8
   dominios: ssh101.com(6), www.ssh101.com(4), stream4us.com(1), 183.giatvcdn.com(1), connect.facebook.net(1), twitter.com(1), platform.twitter.com(1), www.livestreamingcdn.com(1), www.statcounter.com(1), statcounter.com(1), c.statcounter.com(1)
 == https://ssh101.com/ len=2040074
