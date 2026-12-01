@@ -1,15 +1,15 @@
 {
- "https://live20.bozztv.com/akamaissh101/ssh101/retrotoons/chunks.m3u8": {
-  "fallos": 87,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/akamaissh101/ssh101/retrotoons/chunks.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 502"
  },
  "https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/televidaar/livestream1/chunks.m3u8": {
   "fallos": 0,
   "ultimo": "HTTP 403, posible bloqueo por pais"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/retyroxtv/chunks.m3u8": {
-  "fallos": 87,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/retyroxtv/chunks.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  },
  "https://g1.mc-slo.transport.edge-access.net/b08/ngrp:CM_CanaldelaMusica-100044_all/Playlist.m3u8?sense=true": {
   "fallos": 0,
@@ -19,65 +19,65 @@
   "fallos": 0,
   "ultimo": "HTTP 200"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/myevent2025/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/myevent2025/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  },
  "https://scl.edge.grupoz.cl/retroplustvuno/live/chunklist_w1463797368.m3u8": {
-  "fallos": 87,
+  "fallos": 88,
   "ultimo": "HTTP 404"
  },
  "https://scl.edge.grupoz.cl/retroplustvdos/live/chunklist_w349133620.m3u8": {
-  "fallos": 87,
+  "fallos": 88,
   "ultimo": "HTTP 404"
  },
  "https://live2.tensila.com/1-1-1.power-tv/hls/live/mystream.m3u8": {
   "fallos": 0,
   "ultimo": "HTTP 200"
  },
- "https://live20.bozztv.com/giatv/giatv-dball/dball/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/giatv/giatv-dball/dball/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/gokupelis/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
  "https://stream.enlineatv.net/hls/retromusic/index.m3u8": {
   "fallos": 0,
   "ultimo": "HTTP 200"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/gogoplay/playlist.m3u8": {
-  "fallos": 58,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/simplat/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/simplat/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/mixboliviatvhd/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/mixboliviatvhd/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  },
- "https://183.bozztv.com/giatv/giatv-magicplus/magicplus/playlist.m3u8": {
-  "fallos": 59,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  },
- "https://183.bozztv.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
- "https://live20.bozztv.com/giatvplayout7/giatv-210394/tracks-v1a1/mono.ts.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/giatvplayout7/giatv-210394/tracks-v1a1/mono.ts.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/monitvhd/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
- "https://live20.bozztv.com/akamaissh101/ssh101/cartoonclasico/playlist.m3u8": {
-  "fallos": 87,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/akamaissh101/ssh101/cartoonclasico/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 502"
  },
  "https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8": {
   "fallos": 0,
@@ -116,7 +116,7 @@
   "ultimo": "HTTP 200"
  },
  "http://138.59.227.20:8000/play/a05u/index.m3u8": {
-  "fallos": 13,
+  "fallos": 14,
   "ultimo": "URLError"
  },
  "https://livetrx01.vodgc.net/eltrecetv/index.m3u8|Referer=https://vodgc.net": {
@@ -141,23 +141,23 @@
  },
  "http://45.134.141.161:2200/ARG/Net_TV/index.m3u8": {
   "fallos": 0,
-  "ultimo": "HTTP 200"
+  "ultimo": "HTTP 403, posible bloqueo por pais"
  },
  "https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true": {
   "fallos": 0,
   "ultimo": "HTTP 403, posible bloqueo por pais"
  },
- "https://live20.bozztv.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 404"
  },
- "https://live20.bozztv.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 502"
  },
- "https://live20.bozztv.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 502"
  },
  "https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8": {
   "fallos": 0,
@@ -171,29 +171,29 @@
   "fallos": 0,
   "ultimo": "HTTP 200"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/verycoolfgr/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/verycoolfgr/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
- "https://live20.bozztv.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
- "https://live20.bozztv.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8": {
+  "fallos": 1,
+  "ultimo": "HTTP 502"
  },
- "https://lbgo.bozztv.com/ssh101/ssh101/montonestv1/playlist.m3u8": {
-  "fallos": 57,
-  "ultimo": "URLError"
+ "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8": {
+  "fallos": 0,
+  "ultimo": "HTTP 200"
  },
  "https://www.youtube.com/live/434nAi7ibV4": {
-  "fallos": 3,
+  "fallos": 4,
   "ultimo": "no esta transmitiendo en vivo",
   "video_id": "434nAi7ibV4"
  },
  "https://www.youtube.com/live/zpfvKzuCB-k": {
-  "fallos": 3,
+  "fallos": 4,
   "ultimo": "no esta transmitiendo en vivo",
   "video_id": "zpfvKzuCB-k"
  },
@@ -223,7 +223,7 @@
   "video_id": "XhAYcYpPzTc"
  },
  "https://www.youtube.com/live/iaooxPL8G_I": {
-  "fallos": 3,
+  "fallos": 4,
   "ultimo": "no esta transmitiendo en vivo",
   "video_id": "iaooxPL8G_I"
  },
@@ -234,8 +234,8 @@
  },
  "https://www.youtube.com/@canalrural": {
   "fallos": 0,
-  "ultimo": "Sociedad Rural de Jesús María | Consignaciones Córdoba [83ewl7m2HrE, ID nuevo]",
-  "video_id": "83ewl7m2HrE"
+  "ultimo": "CANAL RURAL EN VIVO [w78Zr0J-dIs, ID nuevo]",
+  "video_id": "w78Zr0J-dIs"
  },
  "https://www.youtube.com/live/400k2SKoeh4": {
   "fallos": 0,
