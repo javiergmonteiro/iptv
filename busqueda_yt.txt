@@ -1,17 +1,20 @@
-canales en Live now: 344
-chocho1234 | STEREO RETRO | La mejor musica de todos los tiempos | 1616
-tlzeta | TeleZeta TV | Canal que trae a tu mente todos esos exitos tropicales retro, junto a lo mas reciente | 3027
-gogoplay | Gogoplay TV | Television boliviana publica, canal de señal abierta, señal sateltal tupac katari bolivia | 968
-tvretropalm2020 | TvretroPalmares | Somos un canal de programación Retro, transmitimos series y películas para niños y grandes recuerdos que no pasan y quedan en nuestra memoria, acompáñanos a recordar juntos. | 1119
-monitvhd | Moni TV | Peliculas infantiles para toda la familia ! | 407
-tvcachi | Tv cachí | Transmisiones en vivo, música, series retro películass y transmisiones en vivo. | 1470
-retrohitsmc2 | RetroHitsMC2 | Lo mejor de la musica del recuerdo | 1149
-teleclasik | Teleclsica | Retro tv | 5284
-aipri452 | Himitsu no AiPri | Enjoy the magical world of Himitsu no AiPri, filled with exciting idol performances, catchy songs, friendship, fashion, and unforgettable moments! Join the girls on their journey to become shining idols in this nonstop 24/7 stream. | 7859
-tvretropalmares | Tvretro Palmares | Tvretro Palmares | 843
-tvnilcera | Tvnilcera | Desenho animes e filmes | 1259
-retrocitycinema | RetroCityCinema | Canal de peliculas clasicas | 2544
-verycoolfgr | CIUDAD MAGICA | Es un canal que transmite series y peliculas retro y estrenos | 1322
-gokupelis | gokupelis |  | 325
-canalvariado4 | Mi eventos | Canal retro | 451
-retromagicocnl | Retromagico | Dibujos y series Retro de los 80s y 90s | 1268
+== https://gia.tv/ -> https://gia.tv/ len=41807 '<!DOCTYPE html>\n<html lang="en">\n\n<head>\n    <meta charset="UTF-8">\n    <meta http-equiv="X-UA-Compatible" content="IE=edge">\n\n    <title>Gia TV - Hom'
+  title: Gia TV - Home | Online Entertainment Platform, Latest Movies, Live Channels, Podcasts and more
+  links: /vod2.php, /package-channels.php, /cdn-cgi/l/email-protection
+  m3u8: 
+  giatv ids: 
+== https://www.gia.tv/ -> https://www.gia.tv/ len=57 "ERROR URLError(gaierror(-2, 'Name or service not known'))"
+  title: -
+  links: 
+  m3u8: 
+  giatv ids: 
+== https://gia.tv/channels -> https://gia.tv/404.php len=6851 '<!DOCTYPE html>\n<html>\n<head>\n\t<title>Gia TV - Page Not Found</title>\n\n\t<meta itemprop="name" content="Gia TV - Page Not Found">\n\t<meta name="descript'
+  title: Gia TV - Page Not Found
+  links: 
+  m3u8: 
+  giatv ids: 
+== https://gia.tv/live -> https://gia.tv/404.php len=6851 '<!DOCTYPE html>\n<html>\n<head>\n\t<title>Gia TV - Page Not Found</title>\n\n\t<meta itemprop="name" content="Gia TV - Page Not Found">\n\t<meta name="descript'
+  title: Gia TV - Page Not Found
+  links: 
+  m3u8: 
+  giatv ids: 
