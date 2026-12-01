@@ -1,52 +1,160 @@
-LIVE TVS Cartoon Network (watch.php?id=1207): ['https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8']
-LIVE TVS Nostalgia Movies (watch.php?id=1328): ['https://rpn.bozztv.com/gusa/gusa-moviemagictv/index.m3u8']
-LIVE TVS Western Movie Network (watch.php?id=1204): ['https://rpn.bozztv.com/gusa/gusa-tvstn/tracks-v1a1/index.m3u8']
-LIVE TVS Family Channel (watch.php?id=1228): ['https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8']
-LIVE TVS Hollywood History (watch.php?id=1202): ['https://rpn.bozztv.com/gusa/gusa-tvsfrontier/tracks-v1a1/index.m3u8']
-LIVE TVS Tally Ho (watch.php?id=1208): ['https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/tracks-v1a1/index.m3u8']
-LIVE Giniko Classic Cinema TV (watch.php?id=1225): ['https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8']
-LIVE Giniko Golden TV (watch.php?id=1149): ['https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8']
-LIVE Cartoon Classics (watch.php?id=1151): ['https://rpn.bozztv.com/gusa/gusa-celebrityscene/tracks-v1a1/index.m3u8']
-LIVE Classic TV (watch.php?id=1226): ['https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8']
-LIVE Fright Night Theater: sin link en live.php
-LIVE Comedy Channel (watch.php?id=1218): ['https://bozztv.com/gusa/gusa-tvscomedy/index.m3u8']
-LIVE Hot Rock TV (watch.php?id=1394): ['https://rpn.bozztv.com/gusa/gusa-fighttvplus/index.m3u8']
-LIVE Country Backroads TV (watch.php?id=1474): ['https://rpn3.bozztv.com/dvrfl05/gin-tvpirveli/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDI6NDUgQU0maGFzaF92YWx1ZT1ENm5GcXdtZGhYR0Y4amp0YmFjcTVBPT0mdmFsaWRtaW51dGVzPTE0NDA=']
-LIVE Captiva TV (watch.php?id=1166): ['https://rpn.bozztv.com/gusa/gusa-alright/index.m3u8']
-UC TALTALTVANIMACION: sin match exacto, parecidos: []
-UC TALTALTV ANIMACION2: sin match exacto, parecidos: []
-UC TALTALTV HD: sin match exacto, parecidos: []
-UC GOGOPLAY SD -> ctv8hd
-UC GOGOPLAY MAX -> bbradio
-UC GOGOPLAY TVE: sin match exacto, parecidos: ['bbradio', 'ipersonica', 'ctv8hd']
-UC GOGOPLAY TVE -> bbradio
-UC RETROX-MUSIC: sin match exacto, parecidos: []
-UC SuipachaTV: sin match exacto, parecidos: []
-UC Cañuelas Noticias -> tvcm1
-UC Berisso Radio Digital -> kbuenatv
-UC Cartoon Channel PH -> communitytvcalt
-UC Cine Heroes -> minitv
-UC El Mago TV2 -> nordtv01
-total pares live=111 uc=299
-PRUEBA OK  TVS Cartoon Network | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
-PRUEBA OK  TVS Nostalgia Movies | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-moviemagictv/index.m3u8
-PRUEBA OK  TVS Western Movie Network | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvstn/tracks-v1a1/index.m3u8
-PRUEBA OK  TVS Family Channel | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
-PRUEBA OK  TVS Hollywood History | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvsfrontier/tracks-v1a1/index.m3u8
-PRUEBA OK  TVS Tally Ho | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/tracks-v1a1/index.m3u8
-PRUEBA OK  Giniko Classic Cinema TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8
-PRUEBA OK  Giniko Golden TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
-PRUEBA OK  Cartoon Classics | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-celebrityscene/tracks-v1a1/index.m3u8
-PRUEBA OK  Classic TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
-PRUEBA OK  Comedy Channel | HTTP 200 | https://bozztv.com/gusa/gusa-tvscomedy/index.m3u8
-PRUEBA OK  Hot Rock TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-fighttvplus/index.m3u8
-PRUEBA OK  Country Backroads TV | HTTP 200 | https://rpn3.bozztv.com/dvrfl05/gin-tvpirveli/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDI6NDUgQU0maGFzaF92YWx1ZT1ENm5GcXdtZGhYR0Y4amp0YmFjcTVBPT0mdmFsaWRtaW51dGVzPTE0NDA=
-PRUEBA OK  Captiva TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-alright/index.m3u8
-PRUEBA OK  Gogoplay SD | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
-PRUEBA OK  Gogoplay MAX | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/bbradio/playlist.m3u8
-PRUEBA OK  Gogoplay TVE | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/bbradio/playlist.m3u8
-PRUEBA OK  Cañuelas Noticias | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/tvcm1/playlist.m3u8
-PRUEBA OK  Berisso Radio Digital | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/kbuenatv/playlist.m3u8
-PRUEBA OK  Cartoon Channel PH | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/communitytvcalt/playlist.m3u8
-PRUEBA OK  Cine Heroes | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/minitv/playlist.m3u8
-PRUEBA OK  El Mago TV2 | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/nordtv01/playlist.m3u8
+FICHA 1110 | Gia TV - Watch NRBTV ( GinikoFaith Package) | Live | https://bozztv.com/gfaith/gfaith-nrbtv/index.m3u8
+FICHA 1111 | Gia TV - Watch Amazing Discoveries ( GinikoFaith Unicon TV LIVE ACTION Package) | Live | https://rpn.bozztv.com/gfaith/gfaith-amazing/index.m3u8
+FICHA 1112 | Gia TV - Watch Better Life TV ( GinikoFaith Unicon TV Package) | Live | https://bozztv.com/gfaith/gfaith-betterlife/index.m3u8
+FICHA 1113 | Gia TV - Watch Bible Explorations ( GinikoFaith Package) | Live | https://bozztv.com/gfaith/gfaith-bibleexp/index.m3u8
+FICHA 1115 | Gia TV - Watch Divine TV ( GinikoFaith Package) | Live | https://bozztv.com/gfaith/gfaith-divine/index.m3u8
+FICHA 1116 | Gia TV - Watch JBS ( GinikoFaith Package) | Live | https://bozztv.com/gfaith/gfaith-jbs/tracks-v1a1/index.m3u8
+FICHA 1117 | Gia TV - Watch Secrets Unsealed ( GinikoFaith Package) | Live | https://bozztv.com/gfaith/gfaith-secretsun/index.m3u8
+FICHA 1148 | Watch Giniko Golden TV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
+FICHA 1149 | Watch Giniko Classic Cinema TV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
+FICHA 1150 | Watch Camera Smile TV ( GinikoUSA Americana TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-camerasmile/tracks-v1a1/index.m3u8
+FICHA 1151 | Watch Celebrity Scene TV   ( GinikoUSA Americana TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-celebrityscene/tracks-v1a1/index.m3u8
+FICHA 1153 | Gia TV - Watch NRBTV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-nrbtv/index.m3u8
+FICHA 1157 | Gia TV - Watch TVS Classic Sports ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8
+FICHA 1160 | Gia TV - Watch STGN-49 TV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-stgn/tracks-v1a1/index.m3u8
+FICHA 1166 | Watch Crown of Life ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-alright/index.m3u8
+FICHA 1167 | Watch D2D TV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-d2dtv/index.m3u8
+FICHA 1169 | Watch Chef Roc ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-chefrock/tracks-v1a1/index.m3u8
+FICHA 1171 | Watch Billy C Boxing ( GinikoUSA Unicon TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-billycboxing/tracks-v1a1/index.m3u8
+FICHA 1173 | Watch Mad Dog and Merrill ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-mwg/tracks-v1a1/index.m3u8
+FICHA 1174 | Watch Atlanta United Fan TV ( GinikoUSA LIVE ACTION Package) | Live | https://rpn.bozztv.com/gusa/gusa-auftv/tracks-v1a1/index.m3u8
+FICHA 1175 | Watch Rope2Rope ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-rope2rope/tracks-v1a1/index.m3u8
+FICHA 1177 | Watch Chef Champion ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-chefchampion/index.m3u8
+FICHA 1178 | Watch Hot Rock TV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-hotrock/tracks-v1a1/index.m3u8
+FICHA 1189 | Watch HONOR TV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-honortv/tracks-v1a1/index.m3u8
+FICHA 1202 | Gia TV - Watch TVS Frontier ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvsfrontier/tracks-v1a1/index.m3u8
+FICHA 1203 | Gia TV - Watch TVS Family Channel ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/tracks-v1a1/index.m3u8
+FICHA 1204 | Gia TV - Watch TVS Television Network ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvstn/tracks-v1a1/index.m3u8
+FICHA 1205 | Gia TV - Watch TVS Drive In Movie ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/tracks-v1a1/index.m3u8
+FICHA 1206 | Gia TV - Watch TVS Classic Movies ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvsclassicmovies/index.m3u8
+FICHA 1207 | Gia TV - Watch TVS Western Movie Network ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+FICHA 1208 | Gia TV - Watch TVS Nostalgia Movies ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/tracks-v1a1/index.m3u8
+FICHA 1209 | Gia TV - Watch TVS Hollywood History ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+FICHA 1214 | Watch TVS Travel Network ( WatchyourTV Package) | Live | https://bozztv.com/gusa/gusa-tvstravel/index.m3u8
+FICHA 1216 | Gia TV - Watch TVS Tally Ho ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8
+FICHA 1217 | Watch TVS Select Network ( WatchyourTV Package) | Live | https://bozztv.com/gusa/gusa-tvsselect/index.m3u8
+FICHA 1218 | Watch TVS Comedy Network ( WatchyourTV Package) | Live | https://bozztv.com/gusa/gusa-tvscomedy/index.m3u8
+FICHA 1224 | Gia TV - Watch TVS Sports Bureau ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/tracks-v1a1/index.m3u8
+FICHA 1225 | Watch Classic TV ( GinikoUSA Americana TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8
+FICHA 1226 | Watch Cartoon Classics ( GinikoUSA Americana TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
+FICHA 1228 | Gia TV - Watch TVS Cartoon Network ( WatchyourTV Package) | Live | https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
+FICHA 1266 | Watch Captiva TV ( GinikoUSA Americana TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-captivatv/tracks-v1a1/index.m3u8
+FICHA 1285 | Watch HBCU Gameday ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-HBCU/index.m3u8
+FICHA 1328 | Watch Travel & Food TV ( GinikoUSA Americana TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-moviemagictv/index.m3u8
+FICHA 1335 | Watch iRead2Know ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-iread2know/index.m3u8
+FICHA 1368 | Watch Country Backroads TV ( GinikoUSA Package) | Live | https://rpn.bozztv.com/gusa/gusa-ridgelinetv/index.m3u8
+FICHA 1394 | Watch Fight TV Plus ( GinikoUSA Americana TV Package) | Live | https://rpn.bozztv.com/gusa/gusa-fighttvplus/index.m3u8
+FICHA 1450 | Gia TV - Watch Adjara TV ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-adjara/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NDkgQU0maGFzaF92YWx1ZT1VVzVjSy9FTSt0d2VCUlVnSUpIUG5BPT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1474 | Gia TV - Watch TV Pirveli ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-tvpirveli/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NDkgQU0maGFzaF92YWx1ZT1VVzVjSy9FTSt0d2VCUlVnSUpIUG5BPT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1497 | Gia TV - Watch TV 25 ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-tv25/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NDkgQU0maGFzaF92YWx1ZT1VVzVjSy9FTSt0d2VCUlVnSUpIUG5BPT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1514 | Gia TV - Watch ARB ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-arb/index.m3u8
+FICHA 1516 | Gia TV - Watch ARB Günes ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-arbgunes/index.m3u8
+FICHA 1517 | Gia TV - Watch AZ TV ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-aztvhd/index.m3u8
+FICHA 1518 | Gia TV - Watch AZAD TV ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-azadtv/index.m3u8
+FICHA 1519 | Gia TV - Watch CBC ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-cbc/index.m3u8
+FICHA 1520 | Gia TV - Watch Xezer Xeber ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-xezerx/tracks-v1a1/index.m3u8
+FICHA 1521 | Gia TV - Watch ARB 24 ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-arb24/index.m3u8
+FICHA 1523 | Gia TV - Watch Dünya TV ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-dunyatv/index.m3u8
+FICHA 1526 | Gia TV - Watch Medeniyyet TV ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-medeniyyettv/index.m3u8
+FICHA 1528 | Gia TV - Watch Real TV ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-realtv/index.m3u8
+FICHA 1529 | Gia TV - Watch Space TV ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-spacetv/index.m3u8
+FICHA 1530 | Gia TV - Watch Start TV ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-starttv/index.m3u8
+FICHA 1531 | Gia TV - Watch TMB Azerbaycan ( AZER-S Package) | Live | https://bozztv.com/dvrfl05/azer-tmbazer/index.m3u8
+FICHA 1540 | Gia TV - Watch EuroNews (English) ( Guda Giniko Package) | Live | https://bozztv.com/trn03/gin-euronews/index.m3u8
+FICHA 1544 | Gia TV - Watch TV Formula ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-formulatv/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1549 | Gia TV - Watch GDS TV ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-gdstv/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1573 | Gia TV - Watch Kavkasia TV ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-kavkasia/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1581 | Gia TV - Watch Marao ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-marao/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1642 | Gia TV - Watch Obieqtivi TV ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-obieqtivitv/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1643 | Gia TV - Watch Palitra News ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-palitratv/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1647 | Gia TV - Watch POS TV ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-postv/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 1651 | Gia TV - Watch Rustavi2 ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-rustavi2/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 2008 | Gia TV - Watch Imedi TV ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-imedi/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTAgQU0maGFzaF92YWx1ZT1CSVV5bW1DYmo2TDNXSk43RDlvSWx3PT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 2012 | Gia TV - Watch Gusto TV ( FAST Channels Package) | Live | https://amg01077-amg01077c7-wisptv-us-3741.playouts.now.amagi.tv/playlist/amg01077-gusto-gustousmain-wisptvus/playlist.m3u8
+FICHA 2018 | Watch Ananda TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2020 | Watch Jamuna Television ( Rongo TV Free Plan Package) | Live | None
+FICHA 2021 | Watch Mohona TV ( Rongo TV Rongo TV Free Plan Rongo TV Premium Plan Package) | Live | None
+FICHA 2022 | Watch MY TV HD  ( Rongo TV Rongo TV Free Plan Rongo TV Premium Plan Package) | Live | None
+FICHA 2023 | Watch Channel S ( Rongo TV Free Plan Package) | Live | None
+FICHA 2024 | Watch Asian tv HD  ( Rongo TV Free Plan Package) | Live | None
+FICHA 2025 | Watch BTV Chattagram ( Rongo TV Free Plan Package) | Live | None
+FICHA 2026 | Watch BTV National ( Rongo TV Free Plan Package) | Live | None
+FICHA 2027 | Watch BTV News ( Rongo TV Free Plan Package) | Live | None
+FICHA 2028 | Watch Bijoy TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2029 | Watch Boishakhi TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2031 | Watch SATV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2032 | Watch Sangsad TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2033 | Watch ATN Bangla ( Rongo TV Rongo TV Free Plan Rongo TV Premium Plan Package) | Live | None
+FICHA 2034 | Watch Channel I ( Rongo TV Rongo TV Free Plan Rongo TV Premium Plan Package) | Live | None
+FICHA 2035 | Watch Ekattor TV ( Rongo TV Rongo TV Free Plan Rongo TV Premium Plan Package) | Live | None
+FICHA 2036 | Watch RTV ( Rongo TV Rongo TV Free Plan Rongo TV Premium Plan Package) | Live | None
+FICHA 2037 | Watch Bangla TV ( Rongo TV Rongo TV Free Plan Rongo TV Premium Plan Package) | Live | None
+FICHA 2039 | Watch Global TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2040 | Watch Madani TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2045 | Watch Desh TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2046 | Watch Bangla Vision ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2047 | Watch News 24 HD ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2048 | Watch NTV ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2049 | Watch NEXUS TV ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2050 | Watch EKHON TV ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2051 | Watch Channel 24 HD ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2052 | Watch Channel 9 ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2053 | Watch Deepto TV ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2054 | Watch Maasranga ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2055 | Watch ETV ( Rongo TV Rongo TV Free Plan Package) | Live | None
+FICHA 2057 | Watch ATN News HD ( Rongo TV Free Plan Package) | Live | None
+FICHA 2058 | Watch DBC News ( Rongo TV Free Plan Package) | Live | None
+FICHA 2059 | Watch Independent TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2060 | Watch Somoy TV ( Rongo TV Free Plan Package) | Live | None
+FICHA 2061 | Gia TV - Watch Comedy Channel ( Guda Giniko Package) | Live | https://rpn3.bozztv.com/dvrfl05/gin-comedyarxi/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTEgQU0maGFzaF92YWx1ZT1lS1NUS210WXh3UmRxaWY2UlltSFNRPT0mdmFsaWRtaW51dGVzPTE0NDA=
+FICHA 2063 | Watch Greater Love I ( GinikoFaith Package) | Live | https://rpn.bozztv.com/gfaith/gfaith-greaterlove1/index.m3u8
+FICHA 2064 | Watch Greater Love II ( GinikoFaith Package) | Live | https://rpn.bozztv.com/gfaith/gfaith-greaterlove2/index.m3u8
+LIVE TVS Cartoon Network: [('1228', 'Gia TV - Watch TVS Cartoon Network ( WatchyourTV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8')]
+LIVE TVS Nostalgia Movies: [('1208', 'Gia TV - Watch TVS Nostalgia Movies ( WatchyourTV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/tracks-v1a1/index.m3u8')]
+LIVE TVS Western Movie Network: [('1207', 'Gia TV - Watch TVS Western Movie Network ( WatchyourTV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8')]
+LIVE TVS Family Channel: [('1203', 'Gia TV - Watch TVS Family Channel ( WatchyourTV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/tracks-v1a1/index.m3u8')]
+LIVE TVS Hollywood History: [('1209', 'Gia TV - Watch TVS Hollywood History ( WatchyourTV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8')]
+LIVE TVS Tally Ho: [('1216', 'Gia TV - Watch TVS Tally Ho ( WatchyourTV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8')]
+LIVE Giniko Classic Cinema TV: [('1149', 'Watch Giniko Classic Cinema TV ( GinikoUSA Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8')]
+LIVE Giniko Golden TV: [('1148', 'Watch Giniko Golden TV ( GinikoUSA Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8')]
+LIVE Cartoon Classics: [('1226', 'Watch Cartoon Classics ( GinikoUSA Americana TV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8')]
+LIVE Classic TV: [('1225', 'Watch Classic TV ( GinikoUSA Americana TV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8')]
+LIVE Fright Night Theater: []
+LIVE Comedy Channel: [('2061', 'Gia TV - Watch Comedy Channel ( Guda Giniko Package) | Live', 'https://rpn3.bozztv.com/dvrfl05/gin-comedyarxi/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTEgQU0maGFzaF92YWx1ZT1lS1NUS210WXh3UmRxaWY2UlltSFNRPT0mdmFsaWRtaW51dGVzPTE0NDA=')]
+LIVE Hot Rock TV: [('1178', 'Watch Hot Rock TV ( GinikoUSA Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-hotrock/tracks-v1a1/index.m3u8')]
+LIVE Country Backroads TV: [('1368', 'Watch Country Backroads TV ( GinikoUSA Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-ridgelinetv/index.m3u8')]
+LIVE Captiva TV: [('1266', 'Watch Captiva TV ( GinikoUSA Americana TV Package) | Live', 'https://rpn.bozztv.com/gusa/gusa-captivatv/tracks-v1a1/index.m3u8')]
+UC gogoplaymax | GOGOPLAY MAX | Coleccionsuper
+UC gogoplay | Gogoplay TV | Television boliviana publica, canal de señal abierta, señal sateltal tupac katar
+UC imcu | Cine Heroes | Disfruta de las mejores pelis de Ciencia Ficciòn de Heroes MCU.
+UC streamcnoticias | Cañuelas Noticias | TV, películas, musica, entretenimiento
+UC gogoplaysd | GOGOPLAY SD | Canal de TV satelital con señal abierta, controlado por estudiantes de la univer
+UC berisso | Berisso Radio Digital | La mejor musica
+UC chichoevet | Streamingcanuelas | La trasmicion de cañuelas noticias  stream
+UC elmagotv2 | El Mago TV2 | Transmite desde Rosario de la Frontera provincia de Salta
+UC toonchannelph | Cartoon Channel PH | Home of the Cartoon Favorites
+UC berisso2 | RadioBerisso | RadioBerisso
+PRUEBA OK  TVS Cartoon Network | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
+PRUEBA OK  TVS Nostalgia Movies | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/tracks-v1a1/index.m3u8
+PRUEBA OK  TVS Western Movie Network | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+PRUEBA OK  TVS Family Channel | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/tracks-v1a1/index.m3u8
+PRUEBA OK  TVS Hollywood History | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+PRUEBA OK  TVS Tally Ho | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8
+PRUEBA OK  Giniko Classic Cinema TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
+PRUEBA OK  Giniko Golden TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
+PRUEBA OK  Cartoon Classics | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
+PRUEBA OK  Classic TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8
+PRUEBA OK  Comedy Channel | HTTP 200 | https://rpn3.bozztv.com/dvrfl05/gin-comedyarxi/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTEgQU0maGFzaF92YWx1ZT1lS1NUS210WXh3UmRxaWY2UlltSFNRPT0mdmFsaWRtaW51dGVzPTE0NDA=
+PRUEBA OK  Hot Rock TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-hotrock/tracks-v1a1/index.m3u8
+PRUEBA MAL Country Backroads TV | HTTP 404 | https://rpn.bozztv.com/gusa/gusa-ridgelinetv/index.m3u8
+PRUEBA OK  Captiva TV | HTTP 200 | https://rpn.bozztv.com/gusa/gusa-captivatv/tracks-v1a1/index.m3u8
+PRUEBA OK  GOGOPLAY MAX | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/gogoplaymax/playlist.m3u8
+PRUEBA OK  Gogoplay TV | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8
+PRUEBA OK  Cine Heroes | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
+PRUEBA OK  Cañuelas Noticias | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/streamcnoticias/playlist.m3u8
+PRUEBA OK  GOGOPLAY SD | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/gogoplaysd/playlist.m3u8
+PRUEBA OK  Berisso Radio Digital | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/berisso/playlist.m3u8
+PRUEBA OK  Streamingcanuelas | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/chichoevet/playlist.m3u8
+PRUEBA OK  El Mago TV2 | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8
+PRUEBA OK  Cartoon Channel PH | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/toonchannelph/playlist.m3u8
+PRUEBA OK  RadioBerisso | HTTP 200 | https://183.giatvcdn.com/ssh101/ssh101/berisso2/playlist.m3u8

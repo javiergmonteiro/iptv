@@ -1,45 +1,49 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Cartoon Network
-https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Nostalgia Movies
-https://rpn.bozztv.com/gusa/gusa-moviemagictv/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Western Movie Network
-https://rpn.bozztv.com/gusa/gusa-tvstn/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Family Channel
 https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Hollywood History
-https://rpn.bozztv.com/gusa/gusa-tvsfrontier/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Tally Ho
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Nostalgia Movies
 https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Western Movie Network
+https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Family Channel
+https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Hollywood History
+https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Tally Ho
+https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Giniko Classic Cinema TV
-https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Giniko Golden TV
 https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Giniko Golden TV
+https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Cartoon Classics
-https://rpn.bozztv.com/gusa/gusa-celebrityscene/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Classic TV
 https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Classic TV
+https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Comedy Channel
-https://bozztv.com/gusa/gusa-tvscomedy/index.m3u8
+https://rpn3.bozztv.com/dvrfl05/gin-comedyarxi/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDM6NTEgQU0maGFzaF92YWx1ZT1lS1NUS210WXh3UmRxaWY2UlltSFNRPT0mdmFsaWRtaW51dGVzPTE0NDA=
 #EXTINF:-1 tvg-logo="" group-title="Música",Hot Rock TV
-https://rpn.bozztv.com/gusa/gusa-fighttvplus/index.m3u8
+https://rpn.bozztv.com/gusa/gusa-hotrock/tracks-v1a1/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Música",Country Backroads TV
-https://rpn3.bozztv.com/dvrfl05/gin-tvpirveli/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMS8yMDI2IDI6MDI6NDUgQU0maGFzaF92YWx1ZT1ENm5GcXdtZGhYR0Y4amp0YmFjcTVBPT0mdmFsaWRtaW51dGVzPTE0NDA=
+https://rpn.bozztv.com/gusa/gusa-ridgelinetv/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Varios",Captiva TV
-https://rpn.bozztv.com/gusa/gusa-alright/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Animación",Gogoplay SD
-https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Animación",Gogoplay MAX
-https://183.giatvcdn.com/ssh101/ssh101/bbradio/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Animación",Gogoplay TVE
-https://183.giatvcdn.com/ssh101/ssh101/bbradio/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Argentina",Cañuelas Noticias
-https://183.giatvcdn.com/ssh101/ssh101/tvcm1/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Argentina",Berisso Radio Digital
-https://183.giatvcdn.com/ssh101/ssh101/kbuenatv/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Animación",Cartoon Channel PH
-https://183.giatvcdn.com/ssh101/ssh101/communitytvcalt/playlist.m3u8
+https://rpn.bozztv.com/gusa/gusa-captivatv/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Animación",GOGOPLAY MAX
+https://183.giatvcdn.com/ssh101/ssh101/gogoplaymax/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Animación",Gogoplay TV
+https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Animación",Cine Heroes
-https://183.giatvcdn.com/ssh101/ssh101/minitv/playlist.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/imcu/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Argentina",Cañuelas Noticias
+https://183.giatvcdn.com/ssh101/ssh101/streamcnoticias/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Animación",GOGOPLAY SD
+https://183.giatvcdn.com/ssh101/ssh101/gogoplaysd/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Argentina",Berisso Radio Digital
+https://183.giatvcdn.com/ssh101/ssh101/berisso/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Argentina",Streamingcanuelas
+https://183.giatvcdn.com/ssh101/ssh101/chichoevet/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Animación",El Mago TV2
-https://183.giatvcdn.com/ssh101/ssh101/nordtv01/playlist.m3u8
+https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Animación",Cartoon Channel PH
+https://183.giatvcdn.com/ssh101/ssh101/toonchannelph/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Argentina",RadioBerisso
+https://183.giatvcdn.com/ssh101/ssh101/berisso2/playlist.m3u8
