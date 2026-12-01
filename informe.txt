@@ -1,4 +1,4 @@
-Revision 2026-12-01 01:47 UTC: 18 en la lista, 0 ocultos, 18 total
+Revision 2026-12-01 01:48 UTC: 18 en la lista, 0 ocultos, 18 total
 
 Fallaron esta vez (siguen en la lista):
   [?] Retro Toons ##0  (HTTP 502, fallo 1/2)
@@ -8,7 +8,6 @@ Fallaron esta vez (siguen en la lista):
   [?] Simpsons TV ##0  (HTTP 404, fallo 1/2)
   [?] Mix Bolivia TV ##0  (HTTP 404, fallo 1/2)
   [?] Magic Kids ##0  (HTTP 404, fallo 1/2)
-  [?] TaltalTV Clasico ##0  (TimeoutError, fallo 1/2)
   [?] Cartoon Network Clasico LAT ##0  (HTTP 502, fallo 1/2)
   [?] Cartoon Network Clasico LAT ##1  (HTTP 404, fallo 1/2)
   [?] Canal Retrox TV ##1  (HTTP 404, fallo 1/2)
