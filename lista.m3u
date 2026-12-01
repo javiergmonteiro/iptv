@@ -105,3 +105,37 @@ plugin://plugin.video.youtube/play/?video_id=w78Zr0J-dIs
 plugin://plugin.video.youtube/play/?video_id=400k2SKoeh4
 #EXTINF:-1 tvg-logo="" group-title="YouTube Animación",Popeye
 plugin://plugin.video.youtube/play/?video_id=H3uNIvTive4
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Cartoon Network
+https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Nostalgia Movies
+https://rpn.bozztv.com/gusa/gusa-tvsNostalgiaMovies/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Western Movie Network
+https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Family Channel
+https://rpn.bozztv.com/gusa/gusa-TVSFamilyChannel/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Hollywood History
+https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",TVS Tally Ho
+https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Giniko Classic Cinema TV
+https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Giniko Golden TV
+https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Cartoon Classics
+https://rpn.bozztv.com/gusa/gusa-cartoonclassics/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Clásicos (inglés)",Classic TV
+https://rpn.bozztv.com/gusa/gusa-comedyclassics/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Música",Hot Rock TV
+https://rpn.bozztv.com/gusa/gusa-hotrock/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Varios",Captiva TV
+https://rpn.bozztv.com/gusa/gusa-captivatv/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Animación",Gogoplay MAX
+https://183.giatvcdn.com/ssh101/ssh101/gogoplaymax/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Argentina",Cañuelas Noticias
+https://183.giatvcdn.com/ssh101/ssh101/streamcnoticias/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Animación",Gogoplay SD
+https://183.giatvcdn.com/ssh101/ssh101/gogoplaysd/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Argentina",Berisso Radio Digital
+https://183.giatvcdn.com/ssh101/ssh101/berisso/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Argentina",El Mago TV2
+https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8
