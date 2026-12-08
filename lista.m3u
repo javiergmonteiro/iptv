@@ -15,6 +15,8 @@ https://183.giatvcdn.com/ssh101/ssh101/gokupelis/playlist.m3u8
 https://stream.enlineatv.net/hls/retromusic/index.m3u8
 #EXTINF:0 tvg-id=" tvg-logo="" group-title="Animación",Gogoplay
 https://183.giatvcdn.com/ssh101/ssh101/gogoplay/playlist.m3u8
+#EXTINF:0 tvg-id=" tvg-logo="" group-title="Animación",Magic Kids
+https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 #EXTINF:0 tvg-id=" tvg-logo="" group-title="Animación",Retro Magico
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
 #EXTINF:0 tvg-id=" tvg-logo="" group-title="Animación",Moni TV peliculas
@@ -78,7 +80,7 @@ plugin://plugin.video.youtube/play/?video_id=XhAYcYpPzTc
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",América TV Internacional
 plugin://plugin.video.youtube/play/?video_id=zcWXboTnous
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Canal Rural
-plugin://plugin.video.youtube/play/?video_id=aB9AbjFPIPA
+plugin://plugin.video.youtube/play/?video_id=w78Zr0J-dIs
 #EXTINF:-1 tvg-logo="" group-title="YouTube Animación",Tom y Jerry Clásicos
 plugin://plugin.video.youtube/play/?video_id=400k2SKoeh4
 #EXTINF:-1 tvg-logo="" group-title="YouTube Animación",Popeye
