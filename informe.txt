@@ -1,4 +1,4 @@
-Revision 2026-12-11 05:31 UTC: 59 en la lista, 17 ocultos, 76 total
+Revision 2026-12-11 22:39 UTC: 60 en la lista, 16 ocultos, 76 total
 
 Directos de YouTube:
   [YT] TN  (TN EN VIVO |  SEGUÍ LA TRANSMISIÓN EN VIVO DE TODO NOTICIAS [cb12KmMMDJA])
@@ -19,20 +19,19 @@ No se pudieron verificar (siguen en la lista):
   [~] Telefe Tucumán  (HTTP 403, posible bloqueo por pais)
 
 Ocultos (caidos):
-  [X] Retro Toons  (HTTP 404, 21 fallos seguidos)
-  [X] Canal Retrox TV  (HTTP 404, 21 fallos seguidos)
-  [X] Locomotion  (HTTP 404, 21 fallos seguidos)
-  [X] Retro Plus 1  (HTTP 404, 108 fallos seguidos)
-  [X] Retro Plus 2  (HTTP 404, 108 fallos seguidos)
-  [X] Simpsons TV  (HTTP 404, 21 fallos seguidos)
-  [X] Mix Bolivia TV  (HTTP 404, 21 fallos seguidos)
-  [X] TaltalTV Clasico  (HTTP 502, 12 fallos seguidos)
-  [X] Cartoon Network Clasico LAT  (HTTP 404, 21 fallos seguidos)
-  [X] A24  (URLError, 34 fallos seguidos)
-  [X] Somos Entre Ríos  (HTTP 404, 2 fallos seguidos)
-  [X] Canal 8 San Juan  (HTTP 404, 2 fallos seguidos)
-  [X] Gex TV  (HTTP 404, 21 fallos seguidos)
-  [X] Montones TV  (HTTP 404, 14 fallos seguidos)
-  [X] Yu-Gi-Oh! Duel Monsters  (no esta transmitiendo en vivo, 24 fallos seguidos)
-  [X] Yu-Gi-Oh! GX  (no esta transmitiendo en vivo, 24 fallos seguidos)
-  [X] Canal 26  (no esta transmitiendo en vivo, 24 fallos seguidos)
+  [X] Retro Toons  (HTTP 404, 22 fallos seguidos)
+  [X] Canal Retrox TV  (HTTP 404, 22 fallos seguidos)
+  [X] Locomotion  (HTTP 404, 22 fallos seguidos)
+  [X] Retro Plus 1  (HTTP 404, 109 fallos seguidos)
+  [X] Retro Plus 2  (HTTP 404, 109 fallos seguidos)
+  [X] Simpsons TV  (HTTP 404, 22 fallos seguidos)
+  [X] Mix Bolivia TV  (HTTP 404, 22 fallos seguidos)
+  [X] TaltalTV Clasico  (HTTP 502, 13 fallos seguidos)
+  [X] Cartoon Network Clasico LAT  (HTTP 404, 22 fallos seguidos)
+  [X] A24  (URLError, 35 fallos seguidos)
+  [X] Somos Entre Ríos  (HTTP 404, 3 fallos seguidos)
+  [X] Gex TV  (HTTP 404, 22 fallos seguidos)
+  [X] Montones TV  (HTTP 404, 15 fallos seguidos)
+  [X] Yu-Gi-Oh! Duel Monsters  (no esta transmitiendo en vivo, 25 fallos seguidos)
+  [X] Yu-Gi-Oh! GX  (no esta transmitiendo en vivo, 25 fallos seguidos)
+  [X] Canal 26  (no esta transmitiendo en vivo, 25 fallos seguidos)
