@@ -1,16 +1,17 @@
-Revision 2026-12-15 17:36 UTC: 65 en la lista, 11 ocultos, 76 total
+Revision 2026-12-16 08:16 UTC: 66 en la lista, 10 ocultos, 76 total
 
 Directos de YouTube:
   [YT] TN  (TN EN VIVO |  SEGUÍ LA TRANSMISIÓN EN VIVO DE TODO NOTICIAS [cb12KmMMDJA])
   [YT] C5N  (C5N EN VIVO | Toda la información en un solo lugar | Seguí l [rZtTUCxpPuI])
-  [YT] LN+  (G20 EN VIVO | Milei participa del día 2 de la cumbre | DOBLA [3zsrfhQVruI, ID nuevo])
+  [YT] LN+  (LN+ EN VIVO | Últimas noticias de Argentina y el mundo [FEWZjXJ7M0c, ID nuevo])
   [YT] Crónica TV  (CRÓNICA EN VIVO LAS 24 HORAS [hw4uHyct4vg])
   [YT] Telefe Noticias  (EN VIVO 🔴 TELEFE NOTICIAS 24HS DE INFORMACIÓN [XhAYcYpPzTc])
-  [YT] Canal Rural  (CANAL RURAL EN VIVO [w78Zr0J-dIs, ID nuevo])
+  [YT] Canal Rural  (CANAL RURAL EN VIVO [w78Zr0J-dIs])
 
 Fallaron esta vez (siguen en la lista):
-  [?] Canal 8 San Juan  (HTTP 404, fallo 1/2)
-  [?] El Mago TV2  (HTTP 404, fallo 1/2)
+  [?] TaltalTV Clasico  (TimeoutError, fallo 1/2)
+  [?] Somos Entre Ríos  (HTTP 404, fallo 1/2)
+  [?] Cañuelas Noticias  (HTTP 404, fallo 1/2)
 
 No se pudieron verificar (siguen en la lista):
   [~] Canal 9 Mendoza  (HTTP 403, posible bloqueo por pais)
@@ -26,14 +27,13 @@ No se pudieron verificar (siguen en la lista):
   [~] Popeye  (YouTube no respondio (HTTPError), uso el ultimo ID)
 
 Ocultos (caidos):
-  [X] Retro Toons  (HTTP 404, 27 fallos seguidos)
-  [X] Canal Retrox TV  (HTTP 404, 27 fallos seguidos)
-  [X] Locomotion  (HTTP 404, 27 fallos seguidos)
-  [X] Retro Plus 1  (HTTP 404, 114 fallos seguidos)
-  [X] Retro Plus 2  (HTTP 404, 114 fallos seguidos)
-  [X] Simpsons TV  (HTTP 404, 27 fallos seguidos)
-  [X] Cartoon Network Clasico LAT  (HTTP 404, 27 fallos seguidos)
-  [X] A24  (URLError, 40 fallos seguidos)
-  [X] Caras TV  (HTTP 404, 4 fallos seguidos)
-  [X] Gex TV  (HTTP 404, 27 fallos seguidos)
-  [X] Montones TV  (HTTP 404, 20 fallos seguidos)
+  [X] Retro Toons  (HTTP 404, 28 fallos seguidos)
+  [X] Canal Retrox TV  (HTTP 404, 28 fallos seguidos)
+  [X] Locomotion  (HTTP 404, 28 fallos seguidos)
+  [X] Retro Plus 1  (HTTP 404, 115 fallos seguidos)
+  [X] Retro Plus 2  (HTTP 404, 115 fallos seguidos)
+  [X] Simpsons TV  (HTTP 404, 28 fallos seguidos)
+  [X] Cartoon Network Clasico LAT  (HTTP 404, 28 fallos seguidos)
+  [X] A24  (URLError, 41 fallos seguidos)
+  [X] Gex TV  (HTTP 404, 28 fallos seguidos)
+  [X] Montones TV  (HTTP 404, 21 fallos seguidos)
