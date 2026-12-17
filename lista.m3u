@@ -55,8 +55,6 @@ https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
 #EXTINF:-1 tvg-id="TelefeTucuman.ar" tvg-logo="" group-title="Argentina",Telefe Tucumán
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="SenalU.ar" tvg-logo="" group-title="Argentina",Señal U
-https://183.giatvcdn.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8
 #EXTINF:-1 tvg-id="SomosEntreRios.ar" tvg-logo="" group-title="Argentina",Somos Entre Ríos
 https://183.giatvcdn.com/ssh101/ssh101/somosentrerios/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal8SanJuan.ar" tvg-logo="" group-title="Argentina",Canal 8 San Juan
@@ -76,7 +74,7 @@ plugin://plugin.video.youtube/play/?video_id=cb12KmMMDJA
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",C5N
 plugin://plugin.video.youtube/play/?video_id=rZtTUCxpPuI
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",LN+
-plugin://plugin.video.youtube/play/?video_id=kEY7IX9wrtM
+plugin://plugin.video.youtube/play/?video_id=FEWZjXJ7M0c
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Crónica TV
 plugin://plugin.video.youtube/play/?video_id=hw4uHyct4vg
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Telefe Noticias
@@ -84,7 +82,7 @@ plugin://plugin.video.youtube/play/?video_id=XhAYcYpPzTc
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",América TV Internacional
 plugin://plugin.video.youtube/play/?video_id=zcWXboTnous
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Canal Rural
-plugin://plugin.video.youtube/play/?video_id=o3CQMLT3sqU
+plugin://plugin.video.youtube/play/?video_id=w78Zr0J-dIs
 #EXTINF:-1 tvg-logo="" group-title="YouTube Animación",Tom y Jerry Clásicos
 plugin://plugin.video.youtube/play/?video_id=400k2SKoeh4
 #EXTINF:-1 tvg-logo="" group-title="YouTube Animación",Popeye
