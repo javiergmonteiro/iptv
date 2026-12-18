@@ -1,6 +1,6 @@
 {
  "https://183.giatvcdn.com/akamaissh101/ssh101/retrotoons/chunks.m3u8": {
-  "fallos": 34,
+  "fallos": 35,
   "ultimo": "HTTP 404",
   "link_actual": "https://183.giatvcdn.com/ssh101/ssh101/retrotoons/playlist.m3u8"
  },
@@ -9,7 +9,7 @@
   "ultimo": "HTTP 403, posible bloqueo por pais"
  },
  "https://183.giatvcdn.com/ssh101/ssh101/retyroxtv/chunks.m3u8": {
-  "fallos": 34,
+  "fallos": 35,
   "ultimo": "HTTP 404",
   "link_actual": "https://183.giatvcdn.com/ssh101/ssh101/retyroxtv/playlist.m3u8"
  },
@@ -22,15 +22,15 @@
   "ultimo": "HTTP 200"
  },
  "https://183.giatvcdn.com/ssh101/ssh101/myevent2025/playlist.m3u8": {
-  "fallos": 34,
+  "fallos": 35,
   "ultimo": "HTTP 404"
  },
  "https://scl.edge.grupoz.cl/retroplustvuno/live/chunklist_w1463797368.m3u8": {
-  "fallos": 121,
+  "fallos": 122,
   "ultimo": "HTTP 404"
  },
  "https://scl.edge.grupoz.cl/retroplustvdos/live/chunklist_w349133620.m3u8": {
-  "fallos": 121,
+  "fallos": 122,
   "ultimo": "HTTP 404"
  },
  "https://live2.tensila.com/1-1-1.power-tv/hls/live/mystream.m3u8": {
@@ -54,7 +54,7 @@
   "ultimo": "HTTP 200"
  },
  "https://183.giatvcdn.com/ssh101/ssh101/simplat/playlist.m3u8": {
-  "fallos": 34,
+  "fallos": 35,
   "ultimo": "HTTP 404"
  },
  "https://183.giatvcdn.com/ssh101/ssh101/mixboliviatvhd/playlist.m3u8": {
@@ -70,15 +70,15 @@
   "ultimo": "HTTP 200"
  },
  "https://183.giatvcdn.com/giatvplayout7/giatv-210394/tracks-v1a1/mono.ts.m3u8": {
-  "fallos": 7,
-  "ultimo": "TimeoutError"
+  "fallos": 8,
+  "ultimo": "HTTP 502"
  },
  "https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8": {
   "fallos": 0,
   "ultimo": "HTTP 200"
  },
  "https://183.giatvcdn.com/akamaissh101/ssh101/cartoonclasico/playlist.m3u8": {
-  "fallos": 34,
+  "fallos": 35,
   "ultimo": "HTTP 404",
   "link_actual": "https://183.giatvcdn.com/ssh101/ssh101/cartoonclasico/playlist.m3u8"
  },
@@ -87,7 +87,7 @@
   "ultimo": "HTTP 200"
  },
  "https://pistream.ddns.net/hls/stream.m3u8": {
-  "fallos": 2,
+  "fallos": 3,
   "ultimo": "URLError"
  },
  "https://vtm2.msinteractiva.com/lamil35/lamil35/playlist.m3u8": {
@@ -119,7 +119,7 @@
   "ultimo": "HTTP 200"
  },
  "http://138.59.227.20:8000/play/a05u/index.m3u8": {
-  "fallos": 47,
+  "fallos": 48,
   "ultimo": "URLError"
  },
  "https://livetrx01.vodgc.net/eltrecetv/index.m3u8|Referer=https://vodgc.net": {
@@ -151,17 +151,17 @@
   "ultimo": "HTTP 403, posible bloqueo por pais"
  },
  "https://183.giatvcdn.com/giatv/giatv-canal30tda/canal30tda/chunks.m3u8": {
-  "fallos": 6,
+  "fallos": 7,
   "ultimo": "HTTP 404"
  },
  "https://183.giatvcdn.com/akamaissh101/ssh101/somosentrerios/playlist.m3u8": {
-  "fallos": 3,
+  "fallos": 4,
   "ultimo": "HTTP 404",
   "link_actual": "https://183.giatvcdn.com/ssh101/ssh101/somosentrerios/playlist.m3u8"
  },
  "https://183.giatvcdn.com/akamaissh101/ssh101/canal8sanjuan/playlist.m3u8": {
-  "fallos": 0,
-  "ultimo": "HTTP 200",
+  "fallos": 1,
+  "ultimo": "HTTP 404",
   "link_actual": "https://183.giatvcdn.com/ssh101/ssh101/canal8sanjuan/playlist.m3u8"
  },
  "https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8": {
@@ -185,22 +185,22 @@
   "ultimo": "HTTP 200"
  },
  "https://183.giatvcdn.com/akamaissh101/ssh101/gextvaccess/playlist.m3u8": {
-  "fallos": 34,
+  "fallos": 35,
   "ultimo": "HTTP 404",
   "link_actual": "https://183.giatvcdn.com/ssh101/ssh101/gextvaccess/playlist.m3u8"
  },
  "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8": {
-  "fallos": 27,
+  "fallos": 28,
   "ultimo": "HTTP 404"
  },
  "https://www.youtube.com/live/434nAi7ibV4": {
-  "fallos": 6,
-  "ultimo": "no esta transmitiendo en vivo",
+  "fallos": 0,
+  "ultimo": "YouTube no respondio (HTTPError), uso el ultimo ID",
   "video_id": "434nAi7ibV4"
  },
  "https://www.youtube.com/live/zpfvKzuCB-k": {
-  "fallos": 6,
-  "ultimo": "no esta transmitiendo en vivo",
+  "fallos": 0,
+  "ultimo": "YouTube no respondio (HTTPError), uso el ultimo ID",
   "video_id": "zpfvKzuCB-k"
  },
  "https://www.youtube.com/@todonoticias": {
@@ -229,13 +229,13 @@
   "video_id": "XhAYcYpPzTc"
  },
  "https://www.youtube.com/live/iaooxPL8G_I": {
-  "fallos": 6,
-  "ultimo": "no esta transmitiendo en vivo",
+  "fallos": 0,
+  "ultimo": "YouTube no respondio (HTTPError), uso el ultimo ID",
   "video_id": "iaooxPL8G_I"
  },
  "https://www.youtube.com/live/zcWXboTnous": {
   "fallos": 0,
-  "ultimo": "🔴 AMÉRICA TV INTERNACIONAL EN VIVO 📺 [zcWXboTnous]",
+  "ultimo": "YouTube no respondio (HTTPError), uso el ultimo ID",
   "video_id": "zcWXboTnous"
  },
  "https://www.youtube.com/@canalrural": {
@@ -245,12 +245,12 @@
  },
  "https://www.youtube.com/live/400k2SKoeh4": {
   "fallos": 0,
-  "ultimo": "🔴 LIVE: Tom and Jerry Golden Era Live Stream! | 1940's-1970' [400k2SKoeh4]",
+  "ultimo": "YouTube no respondio (HTTPError), uso el ultimo ID",
   "video_id": "400k2SKoeh4"
  },
  "https://www.youtube.com/live/H3uNIvTive4": {
   "fallos": 0,
-  "ultimo": "🔴 LIVE! NONSTOP Popeye the Sailor Man ⚓ | Classic Cartoon Ma [H3uNIvTive4]",
+  "ultimo": "YouTube no respondio (HTTPError), uso el ultimo ID",
   "video_id": "H3uNIvTive4"
  },
  "https://rpn.bozztv.com/gusa/gusa-TVSCartoonNetwork/index.m3u8": {
