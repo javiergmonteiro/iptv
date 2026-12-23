@@ -53,6 +53,8 @@ http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
 #EXTINF:-1 tvg-id="SomosEntreRios.ar" tvg-logo="" group-title="Argentina",Somos Entre Ríos
 https://183.giatvcdn.com/ssh101/ssh101/somosentrerios/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal8SanJuan.ar" tvg-logo="" group-title="Argentina",Canal 8 San Juan
+https://183.giatvcdn.com/ssh101/ssh101/canal8sanjuan/playlist.m3u8
 #EXTINF:-1 tvg-id="LaClave.cl" tvg-logo="" group-title="Música",La Clave
 https://unlimited1-cl-isp.dps.live/laclavetv/laclavetv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioDuna.cl" tvg-logo="" group-title="Música",Radio Duna
@@ -63,12 +65,14 @@ https://unlimited2-cl-isp.dps.live/pudahueltv/pudahueltv.smil/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/verycoolfgr/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal3KMKTV.cr" tvg-logo="" group-title="Música",Canal 3 KMK TV
 https://183.giatvcdn.com/giatv/giatv-KMKTV/KMKTV/chunks.m3u8
+#EXTINF:-1 tvg-id="MontonesTV.do" tvg-logo="" group-title="Música",Montones TV
+https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",TN
 plugin://plugin.video.youtube/play/?video_id=cb12KmMMDJA
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",C5N
 plugin://plugin.video.youtube/play/?video_id=rZtTUCxpPuI
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",LN+
-plugin://plugin.video.youtube/play/?video_id=UBsB4rhz0XI
+plugin://plugin.video.youtube/play/?video_id=FEWZjXJ7M0c
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Crónica TV
 plugin://plugin.video.youtube/play/?video_id=hw4uHyct4vg
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Telefe Noticias
