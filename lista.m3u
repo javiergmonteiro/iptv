@@ -21,8 +21,6 @@ https://183.giatvcdn.com/ssh101/ssh101/mixboliviatvhd/playlist.m3u8
 https://183.giatvcdn.com/giatv/giatv-magicplus/magicplus/playlist.m3u8
 #EXTINF:0 tvg-id=" tvg-logo="" group-title="Animación",Retro Magico
 https://183.giatvcdn.com/giatv/giatv-retromagicochnl/retromagicochnl/playlist.m3u8
-#EXTINF:0 tvg-id=" tvg-logo="" group-title="Animación",TaltalTV Clasico
-https://183.giatvcdn.com/giatvplayout7/giatv-210394/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 tvg-id=" tvg-logo="" group-title="Animación",Moni TV peliculas
 https://183.giatvcdn.com/ssh101/ssh101/monitvhd/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtremaKidsTV.cr" tvg-country="CR" tvg-logo="" group-title="Animación",Extrema Kids TV
@@ -55,8 +53,6 @@ https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
 #EXTINF:-1 tvg-id="TelefeTucuman.ar" tvg-logo="" group-title="Argentina",Telefe Tucumán
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="SomosEntreRios.ar" tvg-logo="" group-title="Argentina",Somos Entre Ríos
-https://183.giatvcdn.com/ssh101/ssh101/somosentrerios/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal8SanJuan.ar" tvg-logo="" group-title="Argentina",Canal 8 San Juan
 https://183.giatvcdn.com/ssh101/ssh101/canal8sanjuan/playlist.m3u8
 #EXTINF:-1 tvg-id="LaClave.cl" tvg-logo="" group-title="Música",La Clave
@@ -76,7 +72,7 @@ plugin://plugin.video.youtube/play/?video_id=cb12KmMMDJA
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",C5N
 plugin://plugin.video.youtube/play/?video_id=rZtTUCxpPuI
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",LN+
-plugin://plugin.video.youtube/play/?video_id=nSNilhpnAV4
+plugin://plugin.video.youtube/play/?video_id=FEWZjXJ7M0c
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Crónica TV
 plugin://plugin.video.youtube/play/?video_id=hw4uHyct4vg
 #EXTINF:-1 tvg-logo="" group-title="YouTube Noticias",Telefe Noticias
@@ -121,5 +117,3 @@ https://183.giatvcdn.com/ssh101/ssh101/streamcnoticias/playlist.m3u8
 https://183.giatvcdn.com/ssh101/ssh101/gogoplaysd/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Argentina",Berisso Radio Digital
 https://183.giatvcdn.com/ssh101/ssh101/berisso/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Argentina",El Mago TV2
-https://183.giatvcdn.com/ssh101/ssh101/elmagotv2/playlist.m3u8
