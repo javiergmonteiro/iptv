@@ -1,4 +1,4 @@
-Revision 2026-12-26 03:48 UTC: 59 en la lista, 17 ocultos, 76 total
+Revision 2026-12-26 12:06 UTC: 58 en la lista, 18 ocultos, 76 total
 
 Directos de YouTube:
   [YT] TN  (TN EN VIVO |  SEGUÍ LA TRANSMISIÓN EN VIVO DE TODO NOTICIAS [cb12KmMMDJA])
@@ -11,9 +11,6 @@ Directos de YouTube:
   [YT] Tom y Jerry Clásicos  (🔴 LIVE: Tom and Jerry Golden Era Live Stream! | 1940's-1970' [400k2SKoeh4])
   [YT] Popeye  (🔴 LIVE! NONSTOP Popeye the Sailor Man ⚓ | Classic Cartoon Ma [H3uNIvTive4])
 
-Fallaron esta vez (siguen en la lista):
-  [?] Magic Kids  (HTTP 404, fallo 1/2)
-
 No se pudieron verificar (siguen en la lista):
   [~] Canal 9 Mendoza  (HTTP 403, posible bloqueo por pais)
   [~] Canal de la Música  (HTTP 403, posible bloqueo por pais)
@@ -22,20 +19,21 @@ No se pudieron verificar (siguen en la lista):
   [~] Telefe Tucumán  (HTTP 403, posible bloqueo por pais)
 
 Ocultos (caidos):
-  [X] Retro Toons  (HTTP 404, 60 fallos seguidos)
-  [X] Canal Retrox TV  (HTTP 404, 60 fallos seguidos)
-  [X] Locomotion  (HTTP 404, 60 fallos seguidos)
-  [X] Retro Plus 1  (HTTP 404, 147 fallos seguidos)
-  [X] Retro Plus 2  (HTTP 404, 147 fallos seguidos)
-  [X] Simpsons TV  (HTTP 404, 60 fallos seguidos)
-  [X] TaltalTV Clasico  (TimeoutError, 4 fallos seguidos)
-  [X] Cartoon Network Clasico LAT  (HTTP 404, 60 fallos seguidos)
-  [X] MAX Anime  (HTTP 418, 20 fallos seguidos)
-  [X] A24  (URLError, 73 fallos seguidos)
-  [X] Señal U  (HTTP 404, 32 fallos seguidos)
-  [X] Somos Entre Ríos  (HTTP 404, 4 fallos seguidos)
-  [X] Gex TV  (HTTP 404, 60 fallos seguidos)
-  [X] Yu-Gi-Oh! Duel Monsters  (no esta transmitiendo en vivo, 1 fallos seguidos)
-  [X] Yu-Gi-Oh! GX  (no esta transmitiendo en vivo, 1 fallos seguidos)
-  [X] Canal 26  (no esta transmitiendo en vivo, 1 fallos seguidos)
-  [X] El Mago TV2  (HTTP 404, 4 fallos seguidos)
+  [X] Retro Toons  (HTTP 404, 61 fallos seguidos)
+  [X] Canal Retrox TV  (HTTP 404, 61 fallos seguidos)
+  [X] Locomotion  (HTTP 404, 61 fallos seguidos)
+  [X] Retro Plus 1  (HTTP 404, 148 fallos seguidos)
+  [X] Retro Plus 2  (HTTP 404, 148 fallos seguidos)
+  [X] Simpsons TV  (HTTP 404, 61 fallos seguidos)
+  [X] Magic Kids  (HTTP 404, 2 fallos seguidos)
+  [X] TaltalTV Clasico  (TimeoutError, 5 fallos seguidos)
+  [X] Cartoon Network Clasico LAT  (HTTP 404, 61 fallos seguidos)
+  [X] MAX Anime  (HTTP 418, 21 fallos seguidos)
+  [X] A24  (URLError, 74 fallos seguidos)
+  [X] Señal U  (HTTP 404, 33 fallos seguidos)
+  [X] Somos Entre Ríos  (HTTP 404, 5 fallos seguidos)
+  [X] Gex TV  (HTTP 404, 61 fallos seguidos)
+  [X] Yu-Gi-Oh! Duel Monsters  (no esta transmitiendo en vivo, 2 fallos seguidos)
+  [X] Yu-Gi-Oh! GX  (no esta transmitiendo en vivo, 2 fallos seguidos)
+  [X] Canal 26  (no esta transmitiendo en vivo, 2 fallos seguidos)
+  [X] El Mago TV2  (HTTP 404, 5 fallos seguidos)
